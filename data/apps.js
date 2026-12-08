@@ -23,7 +23,7 @@ window.RUBELTECH_APPS = [
     id: "fastsend-local-share",
     name: "FastSend",
     packageName: "com.fastsend.localfileshare",
-    icon: "assets/icons/apps/fastsend.png",
+    icon: "assets/icons/apps/fastsend.webp",
     description: "Fast offline local file sharing across devices over Wi-Fi without needing mobile data or cables.",
     longDescription: [
       "FastSend is a high-speed local file transfer solution built for sharing photos, videos, documents, and folders directly between Android and desktop devices over your local Wi-Fi network.",
@@ -33,17 +33,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.fastsend.localfileshare",
     status: "Available on Google Play",
     screenshots: [
-      "assets/screenshots/apps/fastsend/screen-1.png",
-      "assets/screenshots/apps/fastsend/screen-2.png",
-      "assets/screenshots/apps/fastsend/screen-3.png",
-      "assets/screenshots/apps/fastsend/screen-4.png"
+      "assets/screenshots/apps/fastsend/screen-1.webp",
+      "assets/screenshots/apps/fastsend/screen-2.webp",
+      "assets/screenshots/apps/fastsend/screen-3.webp",
+      "assets/screenshots/apps/fastsend/screen-4.webp"
     ]
   },
   {
     id: "smart-tv-remote",
     name: "Smart TV Remote",
     packageName: "com.smarttvremote.wificast",
-    icon: "assets/icons/apps/smart-tv-remote.png",
+    icon: "assets/icons/apps/smart-tv-remote.webp",
     description: "Control your Smart TV over Wi-Fi with intuitive navigation, media controls, and quick device pairing.",
     longDescription: [
       "Smart TV Remote transforms your Android smartphone into a responsive Wi-Fi remote control for supported Smart TVs and Android TV receiver devices.",
@@ -53,17 +53,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.smarttvremote.wificast",
     status: "Available on Google Play",
     screenshots: [
-      "assets/screenshots/apps/smart-tv-remote/screen-1.png",
-      "assets/screenshots/apps/smart-tv-remote/screen-2.png",
-      "assets/screenshots/apps/smart-tv-remote/screen-3.png",
-      "assets/screenshots/apps/smart-tv-remote/screen-4.png"
+      "assets/screenshots/apps/smart-tv-remote/screen-1.webp",
+      "assets/screenshots/apps/smart-tv-remote/screen-2.webp",
+      "assets/screenshots/apps/smart-tv-remote/screen-3.webp",
+      "assets/screenshots/apps/smart-tv-remote/screen-4.webp"
     ]
   },
   {
     id: "gold-calculator-live",
     name: "Gold Calculator : Live Price",
     packageName: "com.goldcalculator.liveprice",
-    icon: "assets/icons/apps/gold-calculator.png",
+    icon: "assets/icons/apps/gold-calculator.webp",
     description: "Calculate gold value, weight units, purity karats, and live price conversions quickly and accurately.",
     longDescription: [
       "Gold Calculator : Live Price helps buyers, jewelers, and investors calculate gold prices accurately across different weights, purities, and local units.",
@@ -73,17 +73,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.goldcalculator.liveprice",
     status: "Available on Google Play",
     screenshots: [
-      "assets/screenshots/apps/gold-calculator/screen-1.png",
-      "assets/screenshots/apps/gold-calculator/screen-2.png",
-      "assets/screenshots/apps/gold-calculator/screen-3.png",
-      "assets/screenshots/apps/gold-calculator/screen-4.png"
+      "assets/screenshots/apps/gold-calculator/screen-1.webp",
+      "assets/screenshots/apps/gold-calculator/screen-2.webp",
+      "assets/screenshots/apps/gold-calculator/screen-3.webp",
+      "assets/screenshots/apps/gold-calculator/screen-4.webp"
     ]
   },
   {
     id: "doctor-care-bd",
     name: "Doctor Care Thakurgaon Panchagarh",
     packageName: "com.doctorcare.thakurgaon",
-    icon: "assets/icons/apps/doctor-care-bd.png",
+    icon: "assets/icons/apps/doctor-care-bd.webp",
     description: "Healthcare directory for Thakurgaon & Panchagarh districts to find doctors, hospitals, clinics, and emergency services.",
     longDescription: [
       "Doctor Care Thakurgaon Panchagarh is a dedicated regional healthcare directory app helping residents of Thakurgaon and Panchagarh districts in Bangladesh find trusted medical care quickly.",
@@ -93,17 +93,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.doctorcare.thakurgaon",
     status: "Available on Google Play",
     screenshots: [
-      "assets/screenshots/apps/doctor-care-bd/screen-1.png",
-      "assets/screenshots/apps/doctor-care-bd/screen-2.png",
-      "assets/screenshots/apps/doctor-care-bd/screen-3.png",
-      "assets/screenshots/apps/doctor-care-bd/screen-4.png"
+      "assets/screenshots/apps/doctor-care-bd/screen-1.webp",
+      "assets/screenshots/apps/doctor-care-bd/screen-2.webp",
+      "assets/screenshots/apps/doctor-care-bd/screen-3.webp",
+      "assets/screenshots/apps/doctor-care-bd/screen-4.webp"
     ]
   },
   {
     id: "wireless-pc-mouse-keyboard",
     name: "Wireless: PC Mouse & Keyboard",
     packageName: "com.wirelesspc.mousekeyboard",
-    icon: "assets/icons/apps/wireless-pc.png",
+    icon: "assets/icons/apps/wireless-pc.webp",
     description: "Turn your Android phone into a responsive wireless touchpad, mouse, and keyboard for your PC over local Wi-Fi.",
     longDescription: [
       "Wireless: PC Mouse & Keyboard lets you control your Windows PC wirelessly from your Android smartphone over your local Wi-Fi network using our lightweight companion receiver.",
@@ -113,17 +113,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.rubeltech.wirelesspcmousekeyboard",
     status: "Available on Google Play",
     screenshots: [
-      "assets/screenshots/apps/wireless-pc/screen-1.png",
-      "assets/screenshots/apps/wireless-pc/screen-2.png",
-      "assets/screenshots/apps/wireless-pc/screen-3.png",
-      "assets/screenshots/apps/wireless-pc/screen-4.png"
+      "assets/screenshots/apps/wireless-pc/screen-1.webp",
+      "assets/screenshots/apps/wireless-pc/screen-2.webp",
+      "assets/screenshots/apps/wireless-pc/screen-3.webp",
+      "assets/screenshots/apps/wireless-pc/screen-4.webp"
     ]
   },
   {
     id: "secure-vault-applock",
     name: "Secure Vault – App Locker",
     packageName: "com.securevault.applock",
-    icon: "assets/icons/apps/secure-vault.png",
+    icon: "assets/icons/apps/secure-vault.webp",
     description: "Smart App Lock & privacy protection to secure private apps with PIN, pattern, password, or biometric unlock.",
     longDescription: [
       "Secure Vault – App Lock keeps your private apps safe from prying eyes. Lock messaging, gallery, banking, and social apps so only you can open them.",
@@ -151,17 +151,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/shieldclean/screen-1.png",
-      "assets/screenshots/apps/shieldclean/screen-2.png",
-      "assets/screenshots/apps/shieldclean/screen-3.png",
-      "assets/screenshots/apps/shieldclean/screen-4.png"
+      "assets/screenshots/apps/shieldclean/screen-1.webp",
+      "assets/screenshots/apps/shieldclean/screen-2.webp",
+      "assets/screenshots/apps/shieldclean/screen-3.webp",
+      "assets/screenshots/apps/shieldclean/screen-4.webp"
     ]
   },
   {
     id: "autotask-automation",
     name: "AutoTask: Device Automation",
     packageName: "com.autotask.deviceautomation",
-    icon: "assets/icons/apps/autotask.png",
+    icon: "assets/icons/apps/autotask.webp",
     description: "Automate your Android device and simplify daily routines with Trigger-Constraint-Action macros.",
     longDescription: [
       "AutoTask: Device Automation empowers you to automate repetitive Android tasks and customize how your phone responds to everyday events.",
@@ -171,7 +171,7 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/autotask/screen-1.png"
+      "assets/screenshots/apps/autotask/screen-1.webp"
     ]
   },
   {
@@ -196,7 +196,7 @@ window.RUBELTECH_APPS = [
     id: "cleanapp-bulk-uninstaller",
     name: "CleanApp – Bulk Apps Uninstaller",
     packageName: "com.cleanapp.bulkappsuninstaller",
-    icon: "assets/icons/apps/cleanapp.png",
+    icon: "assets/icons/apps/cleanapp.webp",
     description: "Select and uninstall multiple unused Android apps quickly to free up storage and keep your device organized.",
     longDescription: [
       "CleanApp – Bulk App Uninstaller makes decluttering your Android phone effortless by letting you inspect installed user apps and remove multiple unwanted apps in one streamlined flow.",
@@ -206,17 +206,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/cleanapp/screen-1.png",
-      "assets/screenshots/apps/cleanapp/screen-2.png",
-      "assets/screenshots/apps/cleanapp/screen-3.png",
-      "assets/screenshots/apps/cleanapp/screen-4.png"
+      "assets/screenshots/apps/cleanapp/screen-1.webp",
+      "assets/screenshots/apps/cleanapp/screen-2.webp",
+      "assets/screenshots/apps/cleanapp/screen-3.webp",
+      "assets/screenshots/apps/cleanapp/screen-4.webp"
     ]
   },
   {
     id: "all-in-one-currency-converter",
     name: "All in One Currency Converter",
     packageName: "com.allinone.currencyconverter",
-    icon: "assets/icons/apps/currency-converter.png",
+    icon: "assets/icons/apps/currency-converter.webp",
     description: "Fast, clean multi-currency converter supporting global exchange rates and quick travel or finance calculations.",
     longDescription: [
       "All in One Currency Converter delivers fast, reliable exchange rate conversions for travelers, freelancers, and everyday shoppers.",
@@ -226,17 +226,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/currency-converter/screen-1.png",
-      "assets/screenshots/apps/currency-converter/screen-2.png",
-      "assets/screenshots/apps/currency-converter/screen-3.png",
-      "assets/screenshots/apps/currency-converter/screen-4.png"
+      "assets/screenshots/apps/currency-converter/screen-1.webp",
+      "assets/screenshots/apps/currency-converter/screen-2.webp",
+      "assets/screenshots/apps/currency-converter/screen-3.webp",
+      "assets/screenshots/apps/currency-converter/screen-4.webp"
     ]
   },
   {
     id: "hisab-khata-amar-dokan",
     name: "হিসাব খাতা (Amar Dokan)",
     packageName: "com.rubeltechstudio.hisabkhata",
-    icon: "assets/icons/apps/hisab-khata.png",
+    icon: "assets/icons/apps/hisab-khata.webp",
     description: "Simple digital ledger and shop accounting app for tracking daily sales, customer dues, and business records.",
     longDescription: [
       "হিসাব খাতা (Amar Dokan) is a practical digital khata and point-of-sale companion built for small shop owners and local businesses.",
@@ -246,10 +246,10 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/hisab-khata/screen-1.png",
-      "assets/screenshots/apps/hisab-khata/screen-2.png",
-      "assets/screenshots/apps/hisab-khata/screen-3.png",
-      "assets/screenshots/apps/hisab-khata/screen-4.png"
+      "assets/screenshots/apps/hisab-khata/screen-1.webp",
+      "assets/screenshots/apps/hisab-khata/screen-2.webp",
+      "assets/screenshots/apps/hisab-khata/screen-3.webp",
+      "assets/screenshots/apps/hisab-khata/screen-4.webp"
     ]
   },
   {
@@ -266,14 +266,14 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/zakat-calculator/screen-1.png"
+      "assets/screenshots/apps/zakat-calculator/screen-1.webp"
     ]
   },
   {
     id: "contact-data-backup",
     name: "Contact Data – Backup & Restore",
     packageName: "com.contactbackup.restore",
-    icon: "assets/icons/apps/contact-data.png",
+    icon: "assets/icons/apps/contact-data.webp",
     description: "Safely back up, export, and restore your phone contacts in seconds without losing important numbers.",
     longDescription: [
       "Contact Data – Backup & Restore makes it simple to protect your address book before switching phones, resetting your device, or organizing contacts.",
@@ -283,17 +283,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/contact-data/screen-1.png",
-      "assets/screenshots/apps/contact-data/screen-2.png",
-      "assets/screenshots/apps/contact-data/screen-3.png",
-      "assets/screenshots/apps/contact-data/screen-4.png"
+      "assets/screenshots/apps/contact-data/screen-1.webp",
+      "assets/screenshots/apps/contact-data/screen-2.webp",
+      "assets/screenshots/apps/contact-data/screen-3.webp",
+      "assets/screenshots/apps/contact-data/screen-4.webp"
     ]
   },
   {
     id: "medicine-care-pill-reminder",
     name: "Medicine Care: Pill Reminder",
     packageName: "com.medicine.pillreminder",
-    icon: "assets/icons/apps/medicine-care.png",
+    icon: "assets/icons/apps/medicine-care.webp",
     description: "Reliable daily medication schedule and pill reminder app to help you stay on track with prescriptions.",
     longDescription: [
       "Medicine Care: Pill Reminder helps patients and caregivers manage daily medication schedules reliably with timely alerts and clear dosage tracking.",
@@ -303,17 +303,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/medicine-care/screen-1.png",
-      "assets/screenshots/apps/medicine-care/screen-2.png",
-      "assets/screenshots/apps/medicine-care/screen-3.png",
-      "assets/screenshots/apps/medicine-care/screen-4.png"
+      "assets/screenshots/apps/medicine-care/screen-1.webp",
+      "assets/screenshots/apps/medicine-care/screen-2.webp",
+      "assets/screenshots/apps/medicine-care/screen-3.webp",
+      "assets/screenshots/apps/medicine-care/screen-4.webp"
     ]
   },
   {
     id: "sonictune-equalizer",
     name: "SonicTune: Headphone Equalizer",
     packageName: "com.sonictune.equalizer",
-    icon: "assets/icons/apps/sonictune.png",
+    icon: "assets/icons/apps/sonictune.webp",
     description: "Customize your headphone sound with a 9-band graphic equalizer, bass tuning, AutoEQ profiles, and custom presets.",
     longDescription: [
       "SonicTune: Headphone Equalizer is a precision, offline-first Android audio equalizer built on native Android DSP APIs for richer headphone listening.",
@@ -323,17 +323,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/sonictune/screen-1.png",
-      "assets/screenshots/apps/sonictune/screen-2.png",
-      "assets/screenshots/apps/sonictune/screen-3.png",
-      "assets/screenshots/apps/sonictune/screen-4.png"
+      "assets/screenshots/apps/sonictune/screen-1.webp",
+      "assets/screenshots/apps/sonictune/screen-2.webp",
+      "assets/screenshots/apps/sonictune/screen-3.webp",
+      "assets/screenshots/apps/sonictune/screen-4.webp"
     ]
   },
   {
     id: "terranav-offline-maps",
     name: "TerraNav: Offline Maps & GPS",
     packageName: "com.terranav.offlinemaps",
-    icon: "assets/icons/apps/terranav.png",
+    icon: "assets/icons/apps/terranav.webp",
     description: "Explore offline maps, turn-by-turn GPS navigation, route planning, and GPS track recording anywhere.",
     longDescription: [
       "Navigate confidently without mobile data. TerraNav: Offline Maps & GPS brings downloadable OpenStreetMap vector maps, real offline turn-by-turn routing, POI search, and GPX track recording to your Android phone.",
@@ -343,17 +343,17 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/terranav/screen-1.png",
-      "assets/screenshots/apps/terranav/screen-2.png",
-      "assets/screenshots/apps/terranav/screen-3.png",
-      "assets/screenshots/apps/terranav/screen-4.png"
+      "assets/screenshots/apps/terranav/screen-1.webp",
+      "assets/screenshots/apps/terranav/screen-2.webp",
+      "assets/screenshots/apps/terranav/screen-3.webp",
+      "assets/screenshots/apps/terranav/screen-4.webp"
     ]
   },
   {
     id: "whiteboard-draw-teach",
     name: "Whiteboard: Draw & Teach, PDF",
     packageName: "com.whiteboard.drawteachpdf",
-    icon: "assets/icons/apps/whiteboard.png",
+    icon: "assets/icons/apps/whiteboard.webp",
     description: "Interactive digital whiteboard for drawing, teaching lessons, annotating notes, and exporting to PDF.",
     longDescription: [
       "Whiteboard: Draw & Teach, PDF is an intuitive digital canvas built for teachers, students, presenters, and visual thinkers.",
@@ -363,10 +363,10 @@ window.RUBELTECH_APPS = [
     playStoreUrl: "",
     status: "In Development",
     screenshots: [
-      "assets/screenshots/apps/whiteboard/screen-1.png",
-      "assets/screenshots/apps/whiteboard/screen-2.png",
-      "assets/screenshots/apps/whiteboard/screen-3.png",
-      "assets/screenshots/apps/whiteboard/screen-4.png"
+      "assets/screenshots/apps/whiteboard/screen-1.webp",
+      "assets/screenshots/apps/whiteboard/screen-2.webp",
+      "assets/screenshots/apps/whiteboard/screen-3.webp",
+      "assets/screenshots/apps/whiteboard/screen-4.webp"
     ]
   },
   {

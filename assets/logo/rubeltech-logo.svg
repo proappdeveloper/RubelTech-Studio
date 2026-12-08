@@ -1,17 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
   <defs>
-    <linearGradient id="rt-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6943BD"/>
-      <stop offset="50%" stop-color="#4F38A8"/>
-      <stop offset="100%" stop-color="#32228E"/>
+    <linearGradient id="rt-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141b30"/>
+      <stop offset="100%" stop-color="#070912"/>
     </linearGradient>
-    <linearGradient id="rt-shine" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <linearGradient id="rt-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5a3"/>
+      <stop offset="55%" stop-color="#18c9ff"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="url(#rt-grad)"/>
-  <rect width="64" height="64" rx="16" fill="url(#rt-shine)"/>
-  <path d="M20 18h14c6.627 0 11 4.03 11 9.8 0 4.25-2.42 7.55-6.4 8.9L45.5 46h-7.2l-6.1-8.4H26.4V46H20V18zm6.4 5.4v9.1h7.1c3.1 0 5-1.75 5-4.55 0-2.8-1.9-4.55-5-4.55h-7.1z" fill="#FFFFFF"/>
-  <circle cx="48" cy="17" r="4" fill="#C4B5FD"/>
+  <rect width="64" height="64" rx="16" fill="url(#rt-bg)" stroke="#00e5a3" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M20 18h14c6.627 0 11 4.03 11 9.8 0 4.25-2.42 7.55-6.4 8.9L45.5 46h-7.2l-6.1-8.4H26.4V46H20V18zm6.4 5.4v9.1h7.1c3.1 0 5-1.75 5-4.55 0-2.8-1.9-4.55-5-4.55h-7.1z" fill="url(#rt-accent)"/>
+  <circle cx="48" cy="17" r="4" fill="#00e5a3"/>
 </svg>

@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
   <defs>
     <linearGradient id="g4" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#5B3EB5"/>
-      <stop offset="100%" stop-color="#24165F"/>
+      <stop offset="0%" stop-color="#141b30"/>
+      <stop offset="100%" stop-color="#070912"/>
+    </linearGradient>
+    <linearGradient id="a4" x1="28" y1="34" x2="90" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5a3"/>
+      <stop offset="100%" stop-color="#18c9ff"/>
     </linearGradient>
   </defs>
   <rect width="120" height="120" rx="28" fill="url(#g4)"/>
-  <rect x="28" y="34" width="26" height="26" rx="7" fill="#FFFFFF"/>
-  <rect x="64" y="34" width="26" height="26" rx="7" fill="#C4B5FD"/>
-  <rect x="28" y="68" width="26" height="26" rx="7" fill="#C4B5FD"/>
-  <rect x="64" y="68" width="26" height="26" rx="7" fill="#FFFFFF" fill-opacity="0.3" stroke="#FFFFFF" stroke-width="2.5"/>
+  <rect x="28" y="34" width="26" height="26" rx="7" fill="url(#a4)"/>
+  <rect x="64" y="34" width="26" height="26" rx="7" fill="#7c5cff"/>
+  <rect x="28" y="68" width="26" height="26" rx="7" fill="#18c9ff" fill-opacity="0.35" stroke="#18c9ff" stroke-width="2"/>
+  <rect x="64" y="68" width="26" height="26" rx="7" fill="#f4f7ff"/>
 </svg>

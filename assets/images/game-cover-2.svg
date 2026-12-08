@@ -1,16 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" fill="none">
   <defs>
     <linearGradient id="gc2" x1="0" y1="450" x2="800" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1A0F47"/>
-      <stop offset="55%" stop-color="#32228E"/>
-      <stop offset="100%" stop-color="#6943BD"/>
+      <stop offset="0%" stop-color="#070912"/>
+      <stop offset="55%" stop-color="#141b30"/>
+      <stop offset="100%" stop-color="#1a233d"/>
+    </linearGradient>
+    <linearGradient id="gc2accent" x1="330" y1="165" x2="470" y2="285" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c5cff"/>
+      <stop offset="100%" stop-color="#00e5a3"/>
     </linearGradient>
   </defs>
   <rect width="800" height="450" fill="url(#gc2)"/>
-  <circle cx="400" cy="225" r="145" stroke="#C4B5FD" stroke-opacity="0.25" stroke-width="2" stroke-dasharray="12 10"/>
-  <circle cx="400" cy="225" r="105" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2"/>
-  <rect x="330" y="165" width="140" height="120" rx="24" fill="#FFFFFF" fill-opacity="0.14" stroke="#FFFFFF" stroke-width="3"/>
-  <path d="M368 210v30M353 225h30" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
-  <circle cx="428" cy="216" r="8" fill="#C4B5FD"/>
-  <circle cx="445" cy="232" r="8" fill="#FFFFFF"/>
+  <circle cx="400" cy="225" r="145" stroke="#00e5a3" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="12 10"/>
+  <circle cx="400" cy="225" r="105" stroke="#7c5cff" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="330" y="165" width="140" height="120" rx="24" fill="#0f1424" stroke="url(#gc2accent)" stroke-width="3"/>
+  <path d="M368 210v30M353 225h30" stroke="#f4f7ff" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="428" cy="216" r="8" fill="#00e5a3"/>
+  <circle cx="445" cy="232" r="8" fill="#18c9ff"/>
 </svg>

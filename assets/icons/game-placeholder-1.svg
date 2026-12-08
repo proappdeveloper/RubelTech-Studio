@@ -1,11 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
   <defs>
     <linearGradient id="gg1" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7C4DFF"/>
-      <stop offset="100%" stop-color="#24165F"/>
+      <stop offset="0%" stop-color="#1a233d"/>
+      <stop offset="100%" stop-color="#070912"/>
+    </linearGradient>
+    <linearGradient id="ga1" x1="28" y1="24" x2="92" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00e5a3"/>
+      <stop offset="100%" stop-color="#18c9ff"/>
     </linearGradient>
   </defs>
   <rect width="120" height="120" rx="28" fill="url(#gg1)"/>
-  <polygon points="60,24 92,42 92,78 60,96 28,78 28,42" fill="#FFFFFF" fill-opacity="0.15" stroke="#C4B5FD" stroke-width="3"/>
-  <polygon points="50,44 80,60 50,76" fill="#FFFFFF"/>
+  <polygon points="60,24 92,42 92,78 60,96 28,78 28,42" fill="#0f1424" stroke="url(#ga1)" stroke-width="3"/>
+  <polygon points="50,44 80,60 50,76" fill="url(#ga1)"/>
 </svg>
