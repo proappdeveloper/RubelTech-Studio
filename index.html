@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RubelTech Studio | Building Smart Digital Experiences – Android Apps &amp; Games</title>
+  <meta name="description" content="RubelTech Studio is an independent Android Apps Developer and Mobile Game Developer creating productivity applications, Android utility apps, and engaging mobile games on Google Play.">
+  <meta name="keywords" content="RubelTech Studio, Android Apps Developer, Android Utility Apps, Mobile Game Developer, Productivity Applications, Android Software Development">
+  <meta name="author" content="RubelTech Studio">
+  <link rel="canonical" href="https://rubeltechstudio.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RubelTech Studio | Building Smart Digital Experiences">
+  <meta property="og:description" content="Discover useful Android applications, innovative productivity tools, and engaging mobile games by RubelTech Studio.">
+  <meta property="og:url" content="https://rubeltechstudio.vercel.app/">
+  <meta property="og:site_name" content="RubelTech Studio">
+  <meta property="og:image" content="assets/images/rubeltech-banner.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RubelTech Studio | Building Smart Digital Experiences">
+  <meta name="twitter:description" content="Independent Android app and mobile game development studio on Google Play.">
+  <meta name="twitter:image" content="assets/images/rubeltech-banner.jpg">
+
+  <meta name="theme-color" content="#070912">
+  <link rel="icon" type="image/png" href="assets/logo/rubeltech-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function(){try{var t=localStorage.getItem("rubeltech-theme");var s=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",(t==="dark"||t==="light")?t:s);}catch(e){}})();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RubelTech Studio",
+    "url": "https://rubeltechstudio.vercel.app/",
+    "email": "devloperrubel@gmail.com",
+    "description": "Independent Android App & Mobile Game Development Studio.",
+    "sameAs": [
+      "https://play.google.com/store/apps/dev?id=6658454053749605978",
+      "https://t.me/devrubel"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- A. Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="RubelTech Studio Home">
+        <img src="assets/logo/rubeltech-logo.png" alt="RubelTech Studio Logo" class="brand-logo" width="38" height="38">
+        <span>RubelTech Studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+        <a href="apps.html" class="nav-link">Apps</a>
+        <a href="games.html" class="nav-link">Games</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle js-theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <i data-lucide="moon"></i>
+        </button>
+        <a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-play-btn">
+          <i data-lucide="play"></i>
+          <span>Google Play</span>
+        </a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link is-active" aria-current="page">Home</a>
+    <a href="apps.html" class="nav-link">Apps</a>
+    <a href="games.html" class="nav-link">Games</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="privacy.html" class="nav-link">Privacy Policy</a>
+    <a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+      <i data-lucide="play"></i>
+      <span>Google Play Profile</span>
+    </a>
+  </div>
+
+  <main id="main-content">
+    <!-- B. Hero Section -->
+    <section class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb--2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge">
+            <i data-lucide="smartphone"></i>
+            <span>Independent Android App &amp; Game Studio</span>
+          </span>
+          <h1 class="hero-title">Building <span class="hero-title-accent">Smart Digital Experiences</span></h1>
+          <p class="hero-subtitle">
+            Discover useful Android applications, innovative productivity tools, and engaging mobile games designed to make your digital life easier and more enjoyable.
+          </p>
+          <div class="hero-cta">
+            <a href="apps.html" class="btn btn-white">
+              <i data-lucide="layout-grid"></i>
+              <span>Explore Our Apps</span>
+            </a>
+            <a href="games.html" class="btn btn-glass">
+              <i data-lucide="gamepad-2"></i>
+              <span>Discover Our Games</span>
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">19</div>
+              <div class="hero-stat-label">Android Applications</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">7</div>
+              <div class="hero-stat-label">App Categories</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">Google Play</div>
+              <div class="hero-stat-label">Verified Console Brand</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-dock-card">
+          <div class="hero-dock-header">
+            <span class="hero-dock-kicker">Our Play Store Lineup</span>
+            <span class="hero-dock-pill">19 Android Apps</span>
+          </div>
+          <div class="icon-dock">
+            <button type="button" class="dock-tile js-dock-open" data-app-id="fastsend-local-share">
+              <img src="assets/icons/apps/fastsend.png" alt="FastSend icon" class="dock-tile-icon">
+              <span class="dock-tile-title">FastSend</span>
+              <span class="dock-tile-sub">Tools</span>
+            </button>
+            <button type="button" class="dock-tile js-dock-open" data-app-id="smart-tv-remote">
+              <img src="assets/icons/apps/smart-tv-remote.png" alt="Smart TV Remote icon" class="dock-tile-icon">
+              <span class="dock-tile-title">TV Remote</span>
+              <span class="dock-tile-sub">Tools</span>
+            </button>
+            <button type="button" class="dock-tile js-dock-open" data-app-id="gold-calculator-live">
+              <img src="assets/icons/apps/gold-calculator.png" alt="Gold Calculator icon" class="dock-tile-icon">
+              <span class="dock-tile-title">Gold Calc</span>
+              <span class="dock-tile-sub">Finance</span>
+            </button>
+            <button type="button" class="dock-tile js-dock-open" data-app-id="doctor-care-bd">
+              <img src="assets/icons/apps/doctor-care-bd.png" alt="Doctor Care BD icon" class="dock-tile-icon">
+              <span class="dock-tile-title">Doctor Care</span>
+              <span class="dock-tile-sub">Lifestyle</span>
+            </button>
+            <button type="button" class="dock-tile js-dock-open" data-app-id="wireless-pc-mouse-keyboard">
+              <img src="assets/icons/apps/wireless-pc.png" alt="Wireless PC Mouse icon" class="dock-tile-icon">
+              <span class="dock-tile-title">Wireless PC</span>
+              <span class="dock-tile-sub">Productivity</span>
+            </button>
+            <a href="apps.html" class="dock-tile dock-tile--all">
+              <div class="dock-tile-all-badge"><i data-lucide="layout-grid"></i></div>
+              <span class="dock-tile-title">View All</span>
+              <span class="dock-tile-sub">19 Apps →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. About RubelTech Studio -->
+    <section class="section" id="about">
+      <div class="container about-layout">
+        <div class="about-copy">
+          <span class="section-eyebrow">About the Studio</span>
+          <h2 class="section-title">About RubelTech Studio</h2>
+          <p class="section-subtitle">
+            RubelTech Studio is an independent software development brand focused on creating useful Android applications, productivity tools, and entertaining mobile games.
+          </p>
+          <p class="section-subtitle">
+            Our mission is to deliver simple, reliable, and user-friendly digital experiences through quality software development and continuous improvement.
+          </p>
+          <p class="section-subtitle">
+            We believe technology should make everyday life easier.
+          </p>
+          <div style="margin-top:24px;">
+            <a href="about.html" class="btn btn-outline">
+              <span>Learn More About Us</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-pillars">
+          <div class="pillar-card">
+            <div class="icon-box"><i data-lucide="code-2"></i></div>
+            <div>
+              <h3 class="card-title">Quality Development</h3>
+              <p class="card-text">Clean architecture and dependable Android engineering built for everyday stability.</p>
+            </div>
+          </div>
+          <div class="pillar-card">
+            <div class="icon-box"><i data-lucide="smile"></i></div>
+            <div>
+              <h3 class="card-title">User-Friendly Design</h3>
+              <p class="card-text">Intuitive layouts and clear navigation so users can get things done effortlessly.</p>
+            </div>
+          </div>
+          <div class="pillar-card">
+            <div class="icon-box"><i data-lucide="gauge"></i></div>
+            <div>
+              <h3 class="card-title">Performance &amp; Reliability</h3>
+              <p class="card-text">Responsive, resource-conscious software tuned for smooth operation across devices.</p>
+            </div>
+          </div>
+          <div class="pillar-card">
+            <div class="icon-box"><i data-lucide="refresh-cw"></i></div>
+            <div>
+              <h3 class="card-title">Continuous Innovation</h3>
+              <p class="card-text">Ongoing refinements, thoughtful updates, and practical new ideas shaped by user needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Our Android Applications -->
+    <section class="section section-surface" id="apps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Android Portfolio</span>
+          <h2 class="section-title">Our Android Applications</h2>
+          <p class="section-subtitle">
+            Explore our upcoming and in-development Android applications across productivity, utilities, security, and everyday tools.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div id="apps-filters" class="filter-pills" role="group" aria-label="Filter applications by category"></div>
+          <a href="apps.html" class="btn btn-outline btn-sm">
+            <span>View All Apps</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+
+        <div id="apps-grid" class="grid-3-apps" data-limit="6"></div>
+      </div>
+    </section>
+
+    <!-- E. Our Mobile Games -->
+    <section class="section games-section" id="games">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow section-eyebrow--light">Interactive Entertainment</span>
+          <h2 class="section-title section-title--light">Our Mobile Games</h2>
+          <p class="section-subtitle section-subtitle--light">
+            Engaging mobile games crafted with responsive controls, polished visuals, and rewarding gameplay.
+          </p>
+        </div>
+
+        <div id="games-grid" class="grid-2"></div>
+
+        <div style="margin-top:32px;text-align:center;">
+          <a href="games.html" class="btn btn-glass">
+            <i data-lucide="gamepad-2"></i>
+            <span>Explore Full Games Showcase</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. Why Choose RubelTech Studio? -->
+    <section class="section" id="why-choose">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Studio Standards</span>
+          <h2 class="section-title">Why Choose RubelTech Studio?</h2>
+          <p class="section-subtitle">
+            Every application and game we build follows four core principles focused on long-term user trust.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="icon-box"><i data-lucide="award"></i></div>
+            <h3 class="card-title">Quality First</h3>
+            <p class="card-text">Focus on reliable and useful applications built with care and attention to detail.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box"><i data-lucide="layout"></i></div>
+            <h3 class="card-title">User-Friendly Experience</h3>
+            <p class="card-text">Clean interfaces and simple navigation that respect your time and attention.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box"><i data-lucide="zap"></i></div>
+            <h3 class="card-title">Performance Focused</h3>
+            <p class="card-text">Optimized and efficient software designed to run smoothly on a wide range of Android devices.</p>
+          </article>
+          <article class="card">
+            <div class="icon-box"><i data-lucide="trending-up"></i></div>
+            <h3 class="card-title">Continuous Improvement</h3>
+            <p class="card-text">Regular improvements and updates guided by usability, stability, and user feedback.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- G. Development Philosophy -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="philosophy-box">
+          <div>
+            <span class="section-eyebrow section-eyebrow--light">Development Philosophy</span>
+            <h2 class="section-title section-title--light">Technology with Purpose</h2>
+            <p class="section-subtitle section-subtitle--light">
+              We are committed to building practical applications and enjoyable mobile games that provide genuine value to users. Rather than adding unnecessary complexity, we focus on solving real everyday problems with clarity, speed, and thoughtful craftsmanship.
+            </p>
+          </div>
+          <div class="philosophy-points">
+            <div class="philosophy-point">
+              <i data-lucide="check-circle-2"></i>
+              <span>Purpose-built features without bloat</span>
+            </div>
+            <div class="philosophy-point">
+              <i data-lucide="check-circle-2"></i>
+              <span>Clear, honest communication with users</span>
+            </div>
+            <div class="philosophy-point">
+              <i data-lucide="check-circle-2"></i>
+              <span>Consistent quality across apps and games</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- H. Frequently Asked Questions -->
+    <section class="section section-surface" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Quick answers about RubelTech Studio, our Android software, and how to reach us.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span>What is RubelTech Studio?</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              RubelTech Studio is an independent Android app and mobile game development studio focused on building practical productivity tools, utilities, and engaging mobile games for Google Play users.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Where can I download your applications?</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Our published applications and games are distributed through our official Google Play Developer Profile. Whenever an app is live, a direct "View on Google Play" button appears on its card.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>Are your applications free?</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Pricing and monetization depend on each individual application or game. Any in-app purchases, ads, or paid features are clearly disclosed on each app's Google Play Store listing prior to download.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How can I report an issue?</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              You can report bugs or share feedback by emailing devloperrubel@gmail.com or messaging @devrubel on Telegram. Including the app name, your Android version, and steps to reproduce the issue helps us resolve it faster.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>How can I contact the developer?</span>
+              <i data-lucide="chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              You can reach RubelTech Studio directly via email at devloperrubel@gmail.com or on Telegram at @devrubel. Visit our Contact page for quick links.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- I. Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Connect</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">
+            Have a question, feedback, or support request? Reach out directly through our official channels.
+          </p>
+        </div>
+
+        <div class="contact-card-grid">
+          <div class="contact-card">
+            <div>
+              <div class="icon-box"><i data-lucide="mail"></i></div>
+              <h3 class="card-title">Email Support</h3>
+              <p class="card-text">For app support, feedback, or business inquiries.</p>
+              <p class="contact-value">devloperrubel@gmail.com</p>
+            </div>
+            <a href="mailto:devloperrubel@gmail.com" class="btn btn-primary">
+              <i data-lucide="mail"></i>
+              <span>Send Email</span>
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <div>
+              <div class="icon-box"><i data-lucide="send"></i></div>
+              <h3 class="card-title">Telegram</h3>
+              <p class="card-text">Quick direct communication with the developer.</p>
+              <p class="contact-value">@devrubel</p>
+            </div>
+            <a href="https://t.me/devrubel" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <i data-lucide="send"></i>
+              <span>Message on Telegram</span>
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <div>
+              <div class="icon-box"><i data-lucide="play"></i></div>
+              <h3 class="card-title">Google Play Profile</h3>
+              <p class="card-text">Browse our official developer console page on Google Play.</p>
+              <p class="contact-value">Developer ID: 6658454053749605978</p>
+            </div>
+            <a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <i data-lucide="external-link"></i>
+              <span>Google Play Profile</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- J. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">
+            <img src="assets/logo/rubeltech-logo.png" alt="RubelTech Studio Logo" class="brand-logo" width="36" height="36">
+            <span>RubelTech Studio</span>
+          </a>
+          <p class="footer-desc">
+            Independent Android app and mobile game development studio building smart, reliable digital experiences.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="apps.html">Apps</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Legal &amp; Store</h3>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer">Google Play Profile</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:devloperrubel@gmail.com">devloperrubel@gmail.com</a></li>
+            <li><a href="https://t.me/devrubel" target="_blank" rel="noopener noreferrer">Telegram: @devrubel</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 RubelTech Studio. All Rights Reserved.</p>
+        <p>Building Smart Digital Experiences</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Detail Modal -->
+  <div id="detail-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="modal-dialog">
+      <button type="button" id="detail-modal-close" class="modal-close" aria-label="Close preview modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="detail-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="data/apps.js" defer></script>
+  <script src="data/games.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/apps.js" defer></script>
+  <script src="js/games.js" defer></script>
+</body>
+</html>

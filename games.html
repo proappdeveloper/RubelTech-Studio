@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Games | RubelTech Studio</title>
+  <meta name="description" content="Discover engaging mobile games, puzzle titles, and arcade experiences developed by RubelTech Studio for Android.">
+  <meta name="keywords" content="RubelTech Studio Games, Mobile Game Developer, Android Games, Google Play Games">
+  <link rel="canonical" href="https://rubeltechstudio.vercel.app/games.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mobile Games | RubelTech Studio">
+  <meta property="og:description" content="Explore mobile games and gameplay previews from RubelTech Studio.">
+  <meta property="og:url" content="https://rubeltechstudio.vercel.app/games.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mobile Games | RubelTech Studio">
+  <meta name="twitter:description" content="Engaging Android mobile games by RubelTech Studio.">
+
+  <meta name="theme-color" content="#070912">
+  <link rel="icon" type="image/png" href="assets/logo/rubeltech-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function(){try{var t=localStorage.getItem("rubeltech-theme");var s=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",(t==="dark"||t==="light")?t:s);}catch(e){}})();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="RubelTech Studio Home">
+        <img src="assets/logo/rubeltech-logo.png" alt="RubelTech Studio Logo" class="brand-logo" width="38" height="38">
+        <span>RubelTech Studio</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="apps.html" class="nav-link">Apps</a>
+        <a href="games.html" class="nav-link is-active" aria-current="page">Games</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle js-theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+          <i data-lucide="moon"></i>
+        </button>
+        <a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-play-btn">
+          <i data-lucide="play"></i>
+          <span>Google Play</span>
+        </a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="mobile-menu" aria-hidden="true" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="apps.html" class="nav-link">Apps</a>
+    <a href="games.html" class="nav-link is-active" aria-current="page">Games</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+    <a href="privacy.html" class="nav-link">Privacy Policy</a>
+    <a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+      <i data-lucide="play"></i>
+      <span>Google Play Profile</span>
+    </a>
+  </div>
+
+  <main id="main-content">
+    <section class="page-banner" style="background: var(--gradient-gaming);">
+      <div class="container">
+        <span class="section-eyebrow">Interactive Gaming</span>
+        <h1 class="page-banner-title">Our Mobile Games</h1>
+        <p class="page-banner-subtitle">
+          Fun, responsive Android games crafted with clean mechanics, smooth performance, and polished visuals.
+        </p>
+      </div>
+    </section>
+
+    <section class="section games-section">
+      <div class="container">
+        <div class="catalog-controls">
+          <div id="games-filters" class="filter-pills" role="group" aria-label="Filter games by category"></div>
+          <div class="search-box">
+            <i data-lucide="search" style="color:#D5CCF0;"></i>
+            <input type="search" id="games-search" class="search-input search-input--dark" placeholder="Search games..." aria-label="Search games">
+          </div>
+        </div>
+
+        <div id="games-grid" class="grid-2"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand">
+            <img src="assets/logo/rubeltech-logo.png" alt="RubelTech Studio Logo" class="brand-logo" width="36" height="36">
+            <span>RubelTech Studio</span>
+          </a>
+          <p class="footer-desc">
+            Independent Android app and mobile game development studio building smart, reliable digital experiences.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="apps.html">Apps</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Legal &amp; Store</h3>
+          <ul class="footer-links">
+            <li><a href="https://play.google.com/store/apps/dev?id=6658454053749605978" target="_blank" rel="noopener noreferrer">Google Play Profile</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:devloperrubel@gmail.com">devloperrubel@gmail.com</a></li>
+            <li><a href="https://t.me/devrubel" target="_blank" rel="noopener noreferrer">Telegram: @devrubel</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 RubelTech Studio. All Rights Reserved.</p>
+        <p>Building Smart Digital Experiences</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="detail-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+    <div class="modal-dialog">
+      <button type="button" id="detail-modal-close" class="modal-close" aria-label="Close preview modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div id="detail-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="data/games.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/games.js" defer></script>
+</body>
+</html>
